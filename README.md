@@ -1,0 +1,1 @@
+# SampleDotNetCore10Microservice
